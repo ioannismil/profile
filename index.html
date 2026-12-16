@@ -5,320 +5,267 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ioannis Miltiadou | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+  <meta name="description" content="Ioannis Miltiadou: QA Automation Engineer and Football Data Analyst based in Cyprus." />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <div id="app">
-    <nav class="menu-bar" role="navigation" aria-label="Primary Navigation">
-      <a href="#home" class="menu-link active" tabindex="0"><i class="fas fa-home"></i>Home</a>
-      <a href="#about" class="menu-link" tabindex="0"><i class="fas fa-user"></i>About Me</a>
-      <a href="#resume" class="menu-link" tabindex="0"><i class="fas fa-graduation-cap"></i>Resume</a>
-      <a href="#portfolio" class="menu-link" tabindex="0"><i class="fas fa-briefcase"></i>Portfolio</a>
-    </nav>
-    <aside class="profile-sidebar" role="complementary">
-      <div class="profile">
-        <img src="profile.png" alt="Profile picture of Ioannis Miltiadou" class="profile-pic" />
-        <div>
-          <div class="profile-name">Ioannis<br>Miltiadou</div>
-          <div class="profile-title">Automation Engineer | Football Data Analyst</div>
-        </div>
-        <div class="social-icons" aria-label="Social media links">
-          <a href="https://linkedin.com/in/ioannismiltiadous" target="_blank" aria-label="LinkedIn"><i
-              class="fab fa-linkedin-in"></i></a>
-          <a href="https://x.com/ioannis_mtd" target="_blank" aria-label="X (Twitter)"><i
-              class="fab fa-x-twitter"></i></a>
-          <a href="mailto:miltiadouy@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-        <a href="cv.pdf" class="download-btn" style="text-decoration: none;" download>Download CV</a>
+  <a class="skip-link" href="#panels">Skip to content</a>
+
+  <!-- ── Player header ────────────────────────────── -->
+  <header class="player">
+    <div class="page player-inner">
+      <img class="avatar" src="profile.png" alt="Portrait of Ioannis Miltiadou" width="168" height="168" />
+
+      <div class="player-id">
+        <h1 class="player-name">Ioannis Miltiadou</h1>
+        <ul class="positions" aria-label="Positions">
+          <li class="pos pos-main">QA Automation Engineer</li>
+          <li class="pos">Football Data Analyst</li>
+        </ul>
+        <dl class="player-meta">
+          <div><dt>Club</dt><dd>Woodlaine Digital Solutions</dd></div>
+          <div><dt>Based</dt><dd>Pafos, Cyprus</dd></div>
+          <div><dt>Degree</dt><dd>MSc Data Analytics in Football</dd></div>
+        </dl>
       </div>
-    </aside>
-    <div id="main-content-top"></div>
-    <main class="main-content" role="main">
-      <section id="home" class="page-section active" tabindex="0">
-        <h1>Ioannis Miltiadou</h1>
-        <p>Automation Engineer &amp; Football Data Analyst</p>
-      </section>
-      <section id="about" class="page-section" tabindex="0">
-        <h1>About Me</h1>
-        <p>I'm Ioannis Miltiadou, a QA Automation Engineer based in Pafos, Cyprus, with over 4 years of professional
-          experience building robust test automation solutions. I hold a BSc in Applied Informatics and Computer Science
-          from the University of Macedonia, where I developed a strong foundation in software development and
-          problem-solving.</p>
 
-        <p>My professional journey began with a Cloud Engineering internship at Deloitte Greece,
-          Since joining Amdocs in 2021, I've progressed from Junior Test Engineer to Software
-          Development Engineer in Test, where I specialized in developing automation solutions using Java, working with
-          Jenkins and Git, and building data visualization dashboards with Grafana. Currently, I'm a QA Automation
-          Engineer at Woodlaine Digital Solutions, continuing to design scalable automation frameworks and integrate
-          CI/CD pipelines.</p>
+      <div class="player-actions">
+        <a href="cv.pdf" class="btn btn-solid" download>Download CV</a>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://linkedin.com/in/ioannismiltiadous" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/ioannis_mtd" target="_blank" rel="noopener">X</a></li>
+          <li><a href="mailto:miltiadouy@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
 
-        <p>Beyond my technical work, I'm deeply passionate about football analytics. I'm currently pursuing an MSc in
-          Data Analytics in Football at Sports Data Campus, combining my software engineering expertise with tactical
-          analysis. I've earned multiple certifications in performance analysis, data analytics, video analysis, and
-          talent identification from organizations like INSA, PFSA, and AFCAS. My goal is to bridge the gap between
-          technical problem-solving and tactical insights, creating data-driven visualizations and tools that make
-          football analysis actionable and accessible.</p>
+    <div class="page">
+      <dl class="stats">
+        <div><dd>2021</dd><dt>Pro since</dt></div>
+        <div><dd>3</dd><dt>Clubs</dt></div>
+        <div><dd>13</dd><dt>Certifications</dt></div>
+        <div><dd>5</dd><dt>Projects</dt></div>
+        <div><dd>3</dd><dt>Languages</dt></div>
+      </dl>
+    </div>
+  </header>
 
-        <p>I'm fluent in Greek and English, with beginner-level Spanish. When I'm not coding or analyzing football data,
-          I enjoy working on personal projects that range from D&D tools to utility applications, always looking for
-          creative ways to solve problems through technology.</p>
-      </section>
-      <section id="resume" class="page-section" tabindex="0">
-        <h1>Resume</h1>
+  <!-- ── Tabs ─────────────────────────────────────── -->
+  <nav class="tabbar" aria-label="Profile sections">
+    <div class="page">
+      <div class="tabs" role="tablist" aria-label="Profile sections">
+        <a href="#overview" class="tab" role="tab" id="tab-overview" aria-controls="overview">Overview</a>
+        <a href="#career" class="tab" role="tab" id="tab-career" aria-controls="career">Career</a>
+        <a href="#projects" class="tab" role="tab" id="tab-projects" aria-controls="projects">Projects</a>
+        <a href="#honours" class="tab" role="tab" id="tab-honours" aria-controls="honours">Honours</a>
+      </div>
+    </div>
+  </nav>
 
-        <div class="resume-container">
-          <!-- Left Column: Education & Experience -->
-          <div class="resume-main-column">
-            <!-- Education Section -->
-            <div style="margin-bottom: 3rem;">
-              <h2 style="margin-bottom: 1.2rem;">Education</h2>
-              <div class="resume-card" style="margin-bottom: 1.2rem;">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">Sports Data Campus</strong>
-                  <span style="color: #c7c8c9; font-size: 0.9em; white-space: nowrap; margin-left: 1rem;">Oct 2025
-                    - Sep 2026</span>
-                </div>
-                <div style="color: var(--color-text); font-size: 1rem;">MSc Data Analytics in Football</div>
-              </div>
-              <div class="resume-card">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">University of Macedonia</strong>
-                  <span style="color: #c7c8c9; font-size: 0.9em; white-space: nowrap; margin-left: 1rem;">2015 -
-                    2019</span>
-                </div>
-                <div style="color: var(--color-text); font-size: 1rem;">BSc Applied Informatics, Computer Science
-                </div>
-              </div>
-            </div>
+  <main id="panels" class="page panels">
 
-            <!-- Experience Section -->
-            <div style="margin-bottom: 2rem;">
-              <h2 style="margin-bottom: 1.2rem;">Experience</h2>
+    <!-- ── Overview ─────────────────────────────────── -->
+    <section id="overview" class="panel" role="tabpanel" aria-labelledby="tab-overview">
+      <h2 class="visually-hidden">Overview</h2>
+      <div class="bento">
+        <article class="card card-bio">
+          <h3 class="card-head">Bio</h3>
+          <p class="bio-lead">QA Automation Engineer based in Pafos, Cyprus, with over 4 years of professional
+            experience building robust test automation solutions.</p>
+          <p>I hold a BSc in Applied Informatics and Computer Science from the University of Macedonia, where I
+            developed a strong foundation in software development and problem-solving.</p>
+          <p>My professional journey began with a Cloud Engineering internship at Deloitte Greece. Since joining Amdocs
+            in 2021, I've progressed from Junior Test Engineer to Software Development Engineer in Test, where I
+            specialized in developing automation solutions using Java, working with Jenkins and Git, and building data
+            visualization dashboards with Grafana. Currently, I'm a QA Automation Engineer at Woodlaine Digital
+            Solutions, continuing to design scalable automation frameworks and integrate CI/CD pipelines.</p>
+          <p>Beyond my technical work, I'm deeply passionate about football analytics. I hold an MSc in Data
+            Analytics in Football from Sports Data Campus, combining my software engineering expertise with tactical
+            analysis. I've earned multiple certifications in performance analysis, data analytics, video analysis, and
+            talent identification from organizations like INSA, PFSA, and AFCAS. My goal is to bridge the gap between
+            technical problem-solving and tactical insights, creating data-driven visualizations and tools that make
+            football analysis actionable and accessible.</p>
+          <p>I'm fluent in Greek and English, with beginner-level Spanish. When I'm not coding or analyzing football
+            data, I enjoy working on personal projects that range from D&amp;D tools to utility applications, always
+            looking for creative ways to solve problems through technology.</p>
+        </article>
 
-              <div class="resume-card" style="margin-bottom: 1.2rem;">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">QA Automation Engineer</strong>
-                  <span style="color: #c7c8c9; font-size: 0.85em; white-space: nowrap; margin-left: 1rem;">Jul
-                    2025 - Present</span>
-                </div>
-                <div style="color: var(--color-text-muted); margin-bottom: 0.3rem;">Woodlaine Digital Solutions ·
-                  Full-time</div>
-                <div style="color: #999; font-size: 0.9em;">Limassol, Cyprus (Hybrid)</div>
-              </div>
+        <article class="card card-now">
+          <h3 class="card-head">Current club</h3>
+          <p class="now-role">QA Automation Engineer</p>
+          <p class="now-org">Woodlaine Digital Solutions</p>
+          <p class="muted">Jul 2025 – Present · Limassol, Cyprus (Hybrid)</p>
+          <a href="#career" class="card-link" data-tab="career">Full career →</a>
+        </article>
 
-              <div class="resume-card" style="margin-bottom: 1.2rem;">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">Software Development Engineer in
-                    Test</strong>
-                  <span style="color: #c7c8c9; font-size: 0.85em; white-space: nowrap; margin-left: 1rem;">Jan
-                    2023 - Jul 2025</span>
-                </div>
-                <div style="color: var(--color-text-muted); margin-bottom: 0.3rem;">Amdocs · Full-time</div>
-                <div style="color: #999; font-size: 0.9em; margin-bottom: 1rem;">Limassol, Cyprus (Hybrid) · 2 yrs 7
-                  mos</div>
-                <ul
-                  style="margin: 0; padding-left: 1.5rem; color: var(--color-text-muted); font-size: 0.95em; line-height: 1.6;">
-                  <li>Developing automation solutions using Java</li>
-                  <li>Working with Jenkins, Git, and relational databases</li>
-                  <li>Developed and maintaining scripts using Grafana for data visualization</li>
-                  <li>Built a web platform to run test cases on demand</li>
-                </ul>
-              </div>
+        <article class="card card-study">
+          <h3 class="card-head">Academy</h3>
+          <p class="now-role">MSc Data Analytics in Football</p>
+          <p class="now-org">Sports Data Campus</p>
+          <p class="muted">Oct 2025 – Sep 2026</p>
+        </article>
 
-              <div class="resume-card" style="margin-bottom: 1.2rem;">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">Junior Test Engineer</strong>
-                  <span style="color: #c7c8c9; font-size: 0.85em; white-space: nowrap; margin-left: 1rem;">Jun
-                    2021 - Jan 2023</span>
-                </div>
-                <div style="color: var(--color-text-muted); margin-bottom: 0.3rem;">Amdocs · Full-time</div>
-                <div style="color: #999; font-size: 0.9em;">Limassol, Cyprus · 1 yr 8 mos</div>
-              </div>
+        <article class="card card-langs">
+          <h3 class="card-head">Languages</h3>
+          <ul class="langs">
+            <li><span>Greek</span><span class="lang-level">Native</span><span class="meter" style="--v:100%" aria-hidden="true"></span></li>
+            <li><span>English</span><span class="lang-level">Fluent</span><span class="meter" style="--v:100%" aria-hidden="true"></span></li>
+            <li><span>Spanish</span><span class="lang-level">Beginner</span><span class="meter" style="--v:25%" aria-hidden="true"></span></li>
+          </ul>
+        </article>
 
-              <div class="resume-card" style="margin-bottom: 1.2rem;">
-                <div
-                  style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
-                  <strong style="font-size: 1.1rem; color: var(--color-accent);">Cloud Engineer Intern</strong>
-                  <span style="color: #c7c8c9; font-size: 0.85em; white-space: nowrap; margin-left: 1rem;">Dec
-                    2019</span>
-                </div>
-                <div style="color: var(--color-text-muted); margin-bottom: 0.3rem;">Deloitte Greece</div>
-                <div style="color: #999; font-size: 0.9em;">Thessaloniki, Greece · 1 mo</div>
-              </div>
-            </div>
-          </div>
+        <article class="card card-feature">
+          <h3 class="card-head">Featured project</h3>
+          <p class="feature-name">xAssist</p>
+          <p>An analysis studio in your pocket, for football analysts, coaches and scouts.</p>
+          <a href="https://xassist.app" target="_blank" rel="noopener" class="card-link">Visit site →</a>
+        </article>
+      </div>
+    </section>
 
-          <!-- Right Column: Languages & Certifications -->
-          <div class="resume-side-column">
-            <!-- Languages Section -->
-            <div style="margin-bottom: 2.5rem;">
-              <h2 style="margin-bottom: 1.2rem;">Languages</h2>
-              <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-                <div>
-                  <div style="font-weight: 600; margin-bottom: 0.5rem; font-size: 1.05rem;">Greek</div>
-                  <div class="lang-bar">
-                    <div class="fill full"></div>
-                  </div>
-                  <div style="font-size: 0.9em; color: #ccc; margin-top: 0.5rem;">Native speaker</div>
-                </div>
-                <div>
-                  <div style="font-weight: 600; margin-bottom: 0.5rem; font-size: 1.05rem;">English</div>
-                  <div class="lang-bar">
-                    <div class="fill full"></div>
-                  </div>
-                  <div style="font-size: 0.9em; color: #ccc; margin-top: 0.5rem;">Fluent</div>
-                </div>
-                <div>
-                  <div style="font-weight: 600; margin-bottom: 0.5rem; font-size: 1.05rem;">Spanish</div>
-                  <div class="lang-bar">
-                    <div class="fill beginner"></div>
-                  </div>
-                  <div style="font-size: 0.9em; color: #ccc; margin-top: 0.5rem;">Beginner</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Certifications Section -->
-            <div>
-              <h2 style="margin-bottom: 1.2rem;">Certifications</h2>
-
-              <h3 style="font-size: 1rem; color: var(--color-secondary); margin-bottom: 0.8rem; margin-top: 1.5rem;">
-                Football Analytics</h3>
-              <div class="certifications-list">
-                <div>Performance Analyst (INSA)</div>
-                <div>Positional and Relational Football through Data</div>
-                <div>Tableau and Football: A Beginner's Guide</div>
-                <div>Soccer Video Analysis with Nacsport</div>
-                <div>AFCAS Professional Football Scouting Level 1</div>
-                <div>Statistical Modelling in Football</div>
-                <div>Video Analyst Certificate (Once Sport)</div>
-                <div>Data Analysis in Football Level 1 (PFSA)</div>
-                <div>Performance Analysis in Football Level 1 & 2 (PFSA)</div>
-                <div>Talent Identification in Football Level 1 (PFSA)</div>
-              </div>
-
-              <h3 style="font-size: 1rem; color: var(--color-secondary); margin-bottom: 0.8rem; margin-top: 1.5rem;">
-                Technology & Other</h3>
-              <div class="certifications-list">
-                <div>DevOps Foundation Certified Professional</div>
-                <div>AWS Certified Cloud Practitioner</div>
-                <div>UAS Remote Pilot A1/A3 Certificate</div>
-              </div>
-            </div>
-          </div>
+    <!-- ── Career ───────────────────────────────────── -->
+    <section id="career" class="panel" role="tabpanel" aria-labelledby="tab-career">
+      <h2 class="panel-title">Career</h2>
+      <div class="career-grid">
+        <div class="card">
+          <h3 class="card-head">Experience</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Jul 2025 – Present</span>
+              <strong>QA Automation Engineer</strong>
+              <span class="org">Woodlaine Digital Solutions · Full-time</span>
+              <span class="muted">Limassol, Cyprus (Hybrid)</span>
+            </li>
+            <li>
+              <span class="when">Jan 2023 – Jul 2025</span>
+              <strong>Software Development Engineer in Test</strong>
+              <span class="org">Amdocs · Full-time</span>
+              <span class="muted">Limassol, Cyprus (Hybrid) · 2 yrs 7 mos</span>
+              <ul class="notes">
+                <li>Developing automation solutions using Java</li>
+                <li>Working with Jenkins, Git, and relational databases</li>
+                <li>Developed and maintaining scripts using Grafana for data visualization</li>
+                <li>Built a web platform to run test cases on demand</li>
+              </ul>
+            </li>
+            <li>
+              <span class="when">Jun 2021 – Jan 2023</span>
+              <strong>Junior Test Engineer</strong>
+              <span class="org">Amdocs · Full-time</span>
+              <span class="muted">Limassol, Cyprus · 1 yr 8 mos</span>
+            </li>
+            <li>
+              <span class="when">Dec 2019</span>
+              <strong>Cloud Engineer Intern</strong>
+              <span class="org">Deloitte Greece</span>
+              <span class="muted">Thessaloniki, Greece · 1 mo</span>
+            </li>
+          </ol>
         </div>
-      </section>
-      <section id="portfolio" class="page-section" tabindex="0">
-        <h1>Portfolio</h1>
-        <p>Check out some of my personal projects and tools I've built.</p>
-        <div class="portfolio-grid">
-          <div class="project-card">
-            <h3>xAssist</h3>
-            <p>An analysis studio in your pocket. Mobile app for football analysts, coaches and scouts: tag matches
-              live, build shot maps and scouting reports, and cut video clips, right from the sideline.</p>
-            <div>
-              <span class="project-tech">React Native</span>
-              <span class="project-tech">Expo</span>
-              <span class="project-tech">Supabase</span>
-            </div>
-            <a href="https://xassist.app" target="_blank" class="project-link">
-              Visit Site <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>DnD5e Magic Item Card Creator</h3>
-            <p>Create custom magic item cards for Dungeons & Dragons 5th edition campaigns with an easy-to-use
-              interface.</p>
-            <div>
-              <span class="project-tech">JavaScript</span>
-              <span class="project-tech">HTML/CSS</span>
-            </div>
-            <a href="https://ioannismil.github.io/dnd5eMagicItemCardCreator/" target="_blank" class="project-link">
-              Visit Site <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>MTG Trivia</h3>
-            <p>Test your Magic: The Gathering knowledge with four unique trivia games! Guess mana costs, compare card
-              values, identify artwork, and test your knowledge of card prices.</p>
-            <div>
-              <span class="project-tech">Python</span>
-              <span class="project-tech">Flask</span>
-              <span class="project-tech">PostgreSQL</span>
-            </div>
-            <a href="https://mtgtrivia.xyz" target="_blank" class="project-link">
-              Visit Site <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>That But Budget</h3>
-            <p>Budget-friendly alternatives and recommendations platform. Find affordable options for products and
-              services you love.</p>
-            <div>
-              <span class="project-tech">Web App</span>
-            </div>
-            <a href="http://thatbutbudget.com" target="_blank" class="project-link">
-              Visit Site <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>Football Scouting Profile Generator</h3>
-            <p>Generate professional football scouting reports with customizable player profiles, strengths, weaknesses,
-              and potential assessments for talent identification.</p>
-            <div>
-              <span class="project-tech">JavaScript</span>
-              <span class="project-tech">HTML/CSS</span>
-            </div>
-            <a href="https://ioannismil.github.io/scoutingprofilegen/" target="_blank" class="project-link">
-              Visit Site <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>Phases — Android Launcher</h3>
-            <p>A home screen that changes with your day. Give work, gym, weekend or night their own apps, look and
-              behaviour, and switch between them with one swipe, or automatically.</p>
-            <div>
-              <span class="project-tech">Kotlin</span>
-              <span class="project-tech">Jetpack Compose</span>
-              <span class="project-tech">Android</span>
-            </div>
-            <a href="https://github.com/ioannismil/phaseslauncher" target="_blank" class="project-link">
-              View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <h3>BrainTracker</h3>
-            <p>A fast, offline-first notes app for the fixes, commands and screenshots you'll need again. Windows app
-              with global shortcuts and instant search, plus an Android app that syncs directly with your PC, no cloud.</p>
-            <div>
-              <span class="project-tech">Rust</span>
-              <span class="project-tech">Tauri</span>
-              <span class="project-tech">React</span>
-              <span class="project-tech">SQLite</span>
-            </div>
-            <a href="https://github.com/ioannismil/braintracker" target="_blank" class="project-link">
-              View on GitHub <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
+        <div class="card">
+          <h3 class="card-head">Education</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Oct 2025 – Sep 2026</span>
+              <strong>MSc Data Analytics in Football</strong>
+              <span class="org">Sports Data Campus</span>
+            </li>
+            <li>
+              <span class="when">2015 – 2019</span>
+              <strong>BSc Applied Informatics, Computer Science</strong>
+              <span class="org">University of Macedonia</span>
+            </li>
+          </ol>
         </div>
-      </section>
-    </main>
-  </div>
+      </div>
+    </section>
+
+    <!-- ── Projects ─────────────────────────────────── -->
+    <section id="projects" class="panel" role="tabpanel" aria-labelledby="tab-projects">
+      <h2 class="panel-title">Projects <span class="count">5</span></h2>
+      <ul class="project-grid">
+        <li class="card project project-featured">
+          <p class="tags">React Native · Expo · Supabase</p>
+          <h3><a href="https://xassist.app" target="_blank" rel="noopener">xAssist</a></h3>
+          <p>An analysis studio in your pocket. Mobile app for football analysts, coaches and scouts: tag matches live,
+            build shot maps and scouting reports, and cut video clips, right from the sideline.</p>
+          <span class="project-cta" aria-hidden="true">Visit site →</span>
+        </li>
+        <li class="card project">
+          <p class="tags">Rust · Tauri · React · SQLite</p>
+          <h3><a href="https://github.com/ioannismil/braintracker" target="_blank" rel="noopener">BrainTracker</a></h3>
+          <p>A fast, offline-first notes app for the fixes, commands and screenshots you'll need again. Windows app with
+            global shortcuts and instant search, plus an Android app that syncs directly with your PC, no cloud.</p>
+          <span class="project-cta" aria-hidden="true">View on GitHub →</span>
+        </li>
+        <li class="card project">
+          <p class="tags">Kotlin · Jetpack Compose · Android</p>
+          <h3><a href="https://github.com/ioannismil/phaseslauncher" target="_blank" rel="noopener">Phases — Android
+              Launcher</a></h3>
+          <p>A home screen that changes with your day. Give work, gym, weekend or night their own apps, look and
+            behaviour, and switch between them with one swipe, or automatically.</p>
+          <span class="project-cta" aria-hidden="true">View on GitHub →</span>
+        </li>
+        <li class="card project">
+          <p class="tags">Python · Flask · PostgreSQL</p>
+          <h3><a href="https://mtgtrivia.xyz" target="_blank" rel="noopener">MTG Trivia</a></h3>
+          <p>Test your Magic: The Gathering knowledge with four unique trivia games! Guess mana costs, compare card
+            values, identify artwork, and test your knowledge of card prices.</p>
+          <span class="project-cta" aria-hidden="true">Visit site →</span>
+        </li>
+        <li class="card project">
+          <p class="tags">Web App</p>
+          <h3><a href="http://thatbutbudget.com" target="_blank" rel="noopener">That But Budget</a></h3>
+          <p>Budget-friendly alternatives and recommendations platform. Find affordable options for products and
+            services you love.</p>
+          <span class="project-cta" aria-hidden="true">Visit site →</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ── Honours ──────────────────────────────────── -->
+    <section id="honours" class="panel" role="tabpanel" aria-labelledby="tab-honours">
+      <h2 class="panel-title">Honours <span class="count">13</span></h2>
+      <div class="honours-grid">
+        <div class="card">
+          <h3 class="card-head">Football Analytics <span class="count-sm">10</span></h3>
+          <ul class="trophies">
+            <li>Performance Analyst (INSA)</li>
+            <li>Positional and Relational Football through Data</li>
+            <li>Tableau and Football: A Beginner's Guide</li>
+            <li>Soccer Video Analysis with Nacsport</li>
+            <li>AFCAS Professional Football Scouting Level 1</li>
+            <li>Statistical Modelling in Football</li>
+            <li>Video Analyst Certificate (Once Sport)</li>
+            <li>Data Analysis in Football Level 1 (PFSA)</li>
+            <li>Performance Analysis in Football Level 1 &amp; 2 (PFSA)</li>
+            <li>Talent Identification in Football Level 1 (PFSA)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="card-head">Technology &amp; Other <span class="count-sm">3</span></h3>
+          <ul class="trophies">
+            <li>DevOps Foundation Certified Professional</li>
+            <li>AWS Certified Cloud Practitioner</li>
+            <li>UAS Remote Pilot A1/A3 Certificate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page footer">
+    <p>Ioannis Miltiadou</p>
+    <p><a href="mailto:miltiadouy@gmail.com">miltiadouy@gmail.com</a></p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 
