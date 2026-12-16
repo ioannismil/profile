@@ -114,7 +114,6 @@ a { color: inherit; }
   width: clamp(112px, 14vw, 168px);
   aspect-ratio: 1;
   object-fit: cover;
-  object-position: 62% 40%;
   border-radius: 50%;
   border: 4px solid var(--bg);
   box-shadow: 0 0 0 3px var(--green);
@@ -129,6 +128,8 @@ a { color: inherit; }
   letter-spacing: -0.005em;
   margin-bottom: 14px;
 }
+
+.pitch { font-size: 1.08rem; color: var(--fg-2); max-width: 52ch; margin: -4px 0 18px; }
 
 .positions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .pos {
@@ -543,12 +544,41 @@ a { color: inherit; }
 }
 
 /* ── Footer ─────────────────────────────────────────── */
+/* contact call to action */
+.contact { margin-top: 72px; }
+.contact-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 32px;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(80% 140% at 0% 0%, var(--hero-glow), transparent 70%),
+    var(--surface);
+}
+.contact-title {
+  font-family: var(--display);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 0.95;
+  margin-bottom: 6px;
+}
+.contact-card p { color: var(--fg-2); font-size: 1.08rem; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 560px) { .contact-actions, .contact-actions .btn { width: 100%; } }
+.btn-ghost { border: 1px solid var(--line); color: var(--fg); }
+.btn-ghost:hover { border-color: var(--green); color: var(--green); }
+
 .footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 24px;
-  margin-top: 72px;
+  margin-top: 40px;
   padding-top: 20px;
   padding-bottom: 40px;
   color: var(--muted);

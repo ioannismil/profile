@@ -4,11 +4,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ioannis Miltiadou | Portfolio</title>
-  <meta name="description" content="Ioannis Miltiadou: QA Automation Engineer and Football Data Analyst based in Cyprus." />
+  <title>Ioannis Miltiadou | QA Automation Engineer &amp; Football Data Analyst, Cyprus</title>
+  <meta name="description"
+    content="Ioannis Miltiadou is a QA Automation Engineer and Football Data Analyst in Pafos, Cyprus, with an MSc in Data Analytics in Football. Career, projects and 13 certifications." />
+  <meta name="author" content="Ioannis Miltiadou" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://ioannismil.github.io/profile/" />
   <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f1f5f9" media="(prefers-color-scheme: light)" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+  <!-- Link previews (LinkedIn, X, WhatsApp, Slack...) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Ioannis Miltiadou" />
+  <meta property="og:url" content="https://ioannismil.github.io/profile/" />
+  <meta property="og:title" content="Ioannis Miltiadou | QA Automation Engineer &amp; Football Data Analyst" />
+  <meta property="og:description"
+    content="Test automation that scales. Data tools that make football analysis actionable. Based in Pafos, Cyprus." />
+  <meta property="og:image" content="https://ioannismil.github.io/profile/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ioannis Miltiadou, QA Automation Engineer and Football Data Analyst" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="profile:first_name" content="Ioannis" />
+  <meta property="profile:last_name" content="Miltiadou" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@ioannis_mtd" />
+  <meta name="twitter:creator" content="@ioannis_mtd" />
+
+  <!-- Structured data: tells search engines who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://ioannismil.github.io/profile/",
+    "dateModified": "2026-12-16",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://ioannismil.github.io/profile/#person",
+      "name": "Ioannis Miltiadou",
+      "url": "https://ioannismil.github.io/profile/",
+      "image": "https://ioannismil.github.io/profile/img/avatar-336.jpg",
+      "jobTitle": ["QA Automation Engineer", "Football Data Analyst"],
+      "description": "QA Automation Engineer and Football Data Analyst based in Pafos, Cyprus.",
+      "email": "mailto:miltiadouy@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Pafos", "addressCountry": "CY" },
+      "worksFor": { "@type": "Organization", "name": "Woodlaine Digital Solutions" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Macedonia" },
+        { "@type": "EducationalOrganization", "name": "Sports Data Campus" }
+      ],
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MSc Data Analytics in Football" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "BSc Applied Informatics, Computer Science" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "AWS Certified Cloud Practitioner" },
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "DevOps Foundation Certified Professional" }
+      ],
+      "knowsAbout": ["Test automation", "Quality assurance", "Java", "CI/CD", "Jenkins", "Grafana",
+        "Football analytics", "Performance analysis", "Football scouting", "Video analysis", "Data visualization"],
+      "knowsLanguage": ["el", "en", "es"],
+      "sameAs": ["https://linkedin.com/in/ioannismiltiadous", "https://x.com/ioannis_mtd", "https://github.com/ioannismil"]
+    }
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="img/avatar-336.avif" type="image/avif" fetchpriority="high" />
   <link
     href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
@@ -21,7 +85,11 @@
   <!-- ── Player header ────────────────────────────── -->
   <header class="player">
     <div class="page player-inner">
-      <img class="avatar" src="profile.png" alt="Portrait of Ioannis Miltiadou" width="168" height="168" />
+      <picture>
+        <source type="image/avif" srcset="img/avatar-168.avif 168w, img/avatar-336.avif 336w" sizes="(max-width: 1200px) 14vw, 168px" />
+        <source type="image/webp" srcset="img/avatar-168.webp 168w, img/avatar-336.webp 336w" sizes="(max-width: 1200px) 14vw, 168px" />
+        <img class="avatar" src="img/avatar-336.jpg" alt="Portrait of Ioannis Miltiadou" width="168" height="168" fetchpriority="high" />
+      </picture>
 
       <div class="player-id">
         <h1 class="player-name">Ioannis Miltiadou</h1>
@@ -29,6 +97,7 @@
           <li class="pos pos-main">QA Automation Engineer</li>
           <li class="pos">Football Data Analyst</li>
         </ul>
+        <p class="pitch">Test automation that scales. Data tools that make football analysis actionable.</p>
         <dl class="player-meta">
           <div><dt>Club</dt><dd>Woodlaine Digital Solutions</dd></div>
           <div><dt>Based</dt><dd>Pafos, Cyprus</dd></div>
@@ -39,8 +108,8 @@
       <div class="player-actions">
         <a href="cv.pdf" class="btn btn-solid" download>Download CV</a>
         <ul class="socials" aria-label="Social links">
-          <li><a href="https://linkedin.com/in/ioannismiltiadous" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://x.com/ioannis_mtd" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://linkedin.com/in/ioannismiltiadous" target="_blank" rel="me noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/ioannis_mtd" target="_blank" rel="me noopener" aria-label="X (Twitter)">X</a></li>
           <li><a href="mailto:miltiadouy@gmail.com">Email</a></li>
         </ul>
       </div>
@@ -77,7 +146,7 @@
       <div class="bento">
         <article class="card card-bio">
           <h3 class="card-head">Bio</h3>
-          <p class="bio-lead">QA Automation Engineer based in Pafos, Cyprus, with over 4 years of professional
+          <p class="bio-lead">QA Automation Engineer based in Pafos, Cyprus, with over 5 years of professional
             experience building robust test automation solutions.</p>
           <p>I hold a BSc in Applied Informatics and Computer Science from the University of Macedonia, where I
             developed a strong foundation in software development and problem-solving.</p>
@@ -261,8 +330,21 @@
     </section>
   </main>
 
+  <section class="page contact" aria-labelledby="contact-title">
+    <div class="contact-card">
+      <div>
+        <h2 id="contact-title" class="contact-title">Let&rsquo;s talk</h2>
+        <p>QA automation, test strategy or football data: drop me a line.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-solid" href="mailto:miltiadouy@gmail.com?subject=Hello%20Ioannis">Email me</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/ioannismiltiadous" target="_blank" rel="me noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="page footer">
-    <p>Ioannis Miltiadou</p>
+    <p>&copy; 2026 Ioannis Miltiadou &middot; Pafos, Cyprus</p>
     <p><a href="mailto:miltiadouy@gmail.com">miltiadouy@gmail.com</a></p>
   </footer>
 
